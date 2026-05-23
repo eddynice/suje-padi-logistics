@@ -1,0 +1,116 @@
+/* admin/style.css */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+.dashboard-container {
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+header h1 {
+    margin: 0 0 5px 0;
+    color: #1a1f36;
+}
+
+header p {
+    margin: 0;
+    color: #697386;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+@media (max-width: 768px) {
+    .grid { grid-template-columns: 1fr; }
+}
+
+.card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    border: 1px solid #e3e8ee;
+}
+
+.card h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 18px;
+    color: #1a1f36;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+    font-size: 14px;
+    color: #4f566b;
+}
+
+input[type="text"], textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #a5a4a4;
+    border-radius: 6px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+textarea { resize: vertical; }
+
+.btn-submit {
+    background-color: #24292e;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.btn-submit:hover { background-color: #000; }
+
+/* Alerts styling */
+.alert {
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 25px;
+    font-size: 15px;
+}
+.alert.success { background-color: #e3fbe3; color: #0e620e; border: 1px solid #b7ebb7; }
+.alert.error { background-color: #fbe3e3; color: #620e0e; border: 1px solid #ebb7b7; }
+.trk-code { font-family: monospace; font-weight: bold; background: #fff; padding: 2px 6px; border-radius: 4px; border: 1px solid #b7ebb7;}
+
+/* Table view styles */
+.shipment-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.shipment-table th, .shipment-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #e3e8ee;
+    font-size: 14px;
+}
+
+.shipment-table th { background-color: #f8f9fa; color: #4f566b; font-weight: 600; }
+.badge { background: #e3f2fd; color: #0d47a1; padding: 4px 8px; border-radius: 12px; font-size: 12px; font-weight: bold; }
